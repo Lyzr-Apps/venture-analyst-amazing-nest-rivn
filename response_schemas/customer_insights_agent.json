@@ -1,0 +1,40 @@
+{
+  "agent_name": "Customer Insights Agent",
+  "agent_id": "6999625c1b86f70befdb23e8",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "personas": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "age_range": { "type": "string" },
+            "occupation": { "type": "string" },
+            "goals": { "type": "array", "items": { "type": "string" } },
+            "pain_points": { "type": "array", "items": { "type": "string" } },
+            "buying_behavior": { "type": "string" }
+          },
+          "required": ["name", "age_range", "occupation", "goals", "pain_points", "buying_behavior"],
+          "additionalProperties": false
+        }
+      },
+      "top_pain_points": { "type": "array", "items": { "type": "string" } },
+      "demand_signals": { "type": "array", "items": { "type": "string" } },
+      "buying_patterns": { "type": "string" },
+      "segment_recommendations": { "type": "string" }
+    },
+    "required": [
+      "personas",
+      "top_pain_points",
+      "demand_signals",
+      "buying_patterns",
+      "segment_recommendations"
+    ],
+    "additionalProperties": false
+  }
+}

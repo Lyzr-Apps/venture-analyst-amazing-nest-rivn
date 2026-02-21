@@ -1,0 +1,36 @@
+{
+  "agent_name": "Market Research Coordinator",
+  "agent_id": "69996273730bbd74d53e8a88",
+  "description": "Orchestrates the full market research workflow \u2014 routes the user's query to specialized sub-agents, coordinates execution order, and aggregates all findings into a final unified market report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "market_size_and_trends": "string",
+    "competitive_landscape": "string",
+    "customer_insights": "string",
+    "pricing_intelligence": "string",
+    "key_takeaways": [
+      "string"
+    ],
+    "recommendations": [
+      "string"
+    ],
+    "report_title": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "market_size_and_trends": "sample string",
+    "competitive_landscape": "sample string",
+    "customer_insights": "sample string",
+    "pricing_intelligence": "sample string",
+    "key_takeaways": [
+      "sample string"
+    ],
+    "recommendations": [
+      "sample string"
+    ],
+    "report_title": "sample string"
+  }
+}

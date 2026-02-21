@@ -1,0 +1,31 @@
+{
+  "agent_name": "Market Research Coordinator",
+  "agent_id": "69996273730bbd74d53e8a88",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "executive_summary": { "type": "string" },
+      "market_size_and_trends": { "type": "string" },
+      "competitive_landscape": { "type": "string" },
+      "customer_insights": { "type": "string" },
+      "pricing_intelligence": { "type": "string" },
+      "key_takeaways": { "type": "array", "items": { "type": "string" } },
+      "recommendations": { "type": "array", "items": { "type": "string" } },
+      "report_title": { "type": "string" }
+    },
+    "required": [
+      "executive_summary",
+      "market_size_and_trends",
+      "competitive_landscape",
+      "customer_insights",
+      "pricing_intelligence",
+      "key_takeaways",
+      "recommendations",
+      "report_title"
+    ],
+    "additionalProperties": false
+  }
+}

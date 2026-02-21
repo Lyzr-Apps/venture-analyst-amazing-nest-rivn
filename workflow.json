@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Research Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Market Research Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "industry_trends_agent",
+      "type": "Agent",
+      "label": "Industry Trends Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "competitive_intelligence_agent",
+      "type": "Agent",
+      "label": "Competitive Intelligence Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "customer_insights_agent",
+      "type": "Agent",
+      "label": "Customer Insights Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "report_compiler_agent",
+      "type": "Agent",
+      "label": "Report Compiler Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Market Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "industry_trends_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "competitive_intelligence_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "customer_insights_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "report_compiler_agent"
+    },
+    {
+      "source": "report_compiler_agent",
+      "target": "output_node"
+    }
+  ]
+}

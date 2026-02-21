@@ -1,0 +1,40 @@
+{
+  "agent_name": "Competitive Intelligence Agent",
+  "agent_id": "6999625b72a2e3b0eaab97af",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "competitors": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "description": { "type": "string" },
+            "pricing": { "type": "string" },
+            "strengths": { "type": "array", "items": { "type": "string" } },
+            "weaknesses": { "type": "array", "items": { "type": "string" } },
+            "market_position": { "type": "string" }
+          },
+          "required": ["name", "description", "pricing", "strengths", "weaknesses", "market_position"],
+          "additionalProperties": false
+        }
+      },
+      "pricing_overview": { "type": "string" },
+      "market_gaps": { "type": "array", "items": { "type": "string" } },
+      "strategic_opportunities": { "type": "array", "items": { "type": "string" } },
+      "landscape_summary": { "type": "string" }
+    },
+    "required": [
+      "competitors",
+      "pricing_overview",
+      "market_gaps",
+      "strategic_opportunities",
+      "landscape_summary"
+    ],
+    "additionalProperties": false
+  }
+}

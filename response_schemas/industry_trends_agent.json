@@ -1,0 +1,27 @@
+{
+  "agent_name": "Industry Trends Agent",
+  "agent_id": "6999625bdeebc613f1586513",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "market_size": { "type": "string" },
+      "growth_rate": { "type": "string" },
+      "emerging_trends": { "type": "array", "items": { "type": "string" } },
+      "regulatory_factors": { "type": "array", "items": { "type": "string" } },
+      "macro_signals": { "type": "array", "items": { "type": "string" } },
+      "summary": { "type": "string" }
+    },
+    "required": [
+      "market_size",
+      "growth_rate",
+      "emerging_trends",
+      "regulatory_factors",
+      "macro_signals",
+      "summary"
+    ],
+    "additionalProperties": false
+  }
+}

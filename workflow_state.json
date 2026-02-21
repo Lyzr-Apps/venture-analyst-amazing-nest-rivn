@@ -1,0 +1,16 @@
+{
+  "manager_agent_id": "69996273730bbd74d53e8a88",
+  "sub_agents": {
+    "industry_trends": "6999625bdeebc613f1586513",
+    "competitive_intelligence": "6999625b72a2e3b0eaab97af",
+    "customer_insights": "6999625c1b86f70befdb23e8",
+    "report_compiler": "6999625c72a2e3b0eaab97b1"
+  },
+  "all_agent_ids": [
+    "69996273730bbd74d53e8a88",
+    "6999625bdeebc613f1586513",
+    "6999625b72a2e3b0eaab97af",
+    "6999625c1b86f70befdb23e8",
+    "6999625c72a2e3b0eaab97b1"
+  ]
+}
